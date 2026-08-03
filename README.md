@@ -1,25 +1,35 @@
-# AI Destekli Ağ Güvenlik Tarayıcı Aracı
+# AI-Powered Cybersecurity Scanner
 
-Bu proje, BVA5108 Yapay Zeka Destekli Siber Güvenlik dersi final ödevi kapsamında geliştirilmiştir.
+An AI-powered cybersecurity assessment tool developed to analyze websites using port scanning, HTTP security header analysis, and AI-assisted risk evaluation.
 
-## Kullanılan Modüller
+## Features
 
-- M1: Port Tarama
-- M3: Web Header Analizi
+- Port scanning
+- HTTP security header analysis
+- AI-assisted vulnerability assessment
+- HTML report generation
 
-## Kullanılan Teknolojiler
+## Technologies
 
-- Python 3
+- Python
 - Kali Linux
 - Nmap
 - Google Gemini API
-- HTML raporlama
+- HTML
 
-## Kurulum
+## Installation
 
 ```bash
 sudo apt update
-sudo apt install python3 python3-pip python3-venv nmap git -y
-python3 -m venv venv
-source venv/bin/activate
-pip install -r requirements.txt
+```
+
+## Project Structure
+
+- M1: Port Scanning
+- M3: HTTP Security Header Analysis
+- AI Risk Assessment
+- HTML Report Generator
+
+## Author
+
+Nisanur Kurtuluş
